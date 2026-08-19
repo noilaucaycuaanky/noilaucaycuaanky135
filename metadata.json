@@ -1,0 +1,8 @@
+{
+  "name": "An Qi (安崎) Fan Hub",
+  "description": "Modern responsive fan website for Chinese singer and performer An Qi (安崎), featuring music, schedule, gallery, videos, and fan community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
